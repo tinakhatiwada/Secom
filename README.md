@@ -8,7 +8,7 @@ class, 41,951 missing values).
 This README documents how to reproduce the paper's results and records the
 honest, re-run findings. It supports the manuscript *"Robust Predictive
 Maintenance on the SECOM Dataset: A Leakage-Controlled, Uncertainty-Aware
-Benchmark under Extreme Class Imbalance"* (Regmi, Khatiwada, Shakya).
+Benchmark under Extreme Class Imbalance"* .
 
 > **License / usage:** This repository is released under an **All Rights
 > Reserved** proprietary license (see `LICENSE`). The code and results are made
